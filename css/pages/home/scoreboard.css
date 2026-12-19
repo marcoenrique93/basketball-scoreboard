@@ -1,0 +1,63 @@
+@font-face {
+  font-display: fallback;
+  font-family: CursedTimer;
+  src: url("/fonts/CursedTimer.ttf");
+}
+
+@scope (.scoreboard) {
+  :scope {
+    width: 90%;
+    max-width: 410px;
+    color: white;
+    text-align: center;
+  }
+  .columns {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .title {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+    font-size: 2.2rem;
+    margin-bottom: 1.16rem;
+  }
+
+  .score {
+    background-color: rgba(8, 0, 1, 1);
+    font-family: CursedTimer, Arial, Helvetica, sans-serif;
+    color: rgba(249, 79, 109, 1);
+    font-size: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0.2em;
+    margin-bottom: 1.44rem;
+  }
+
+  .btns {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    justify-content: center;
+    column-gap: 0.5rem;
+  }
+
+  .btn {
+    font-family: CursedTimer, Arial, Helvetica, sans-serif;
+    border: solid 2px rgba(154, 171, 216, 1);
+    background-color: transparent;
+    color: rgba(154, 171, 216, 1);
+    border-radius: 5px;
+    padding: 0.8em;
+    transition:
+      background-color,
+      color 300ms;
+  }
+
+  .btn:hover {
+    background-color: rgba(154, 171, 216, 1);
+    color: black;
+    cursor: pointer;
+  }
+}
