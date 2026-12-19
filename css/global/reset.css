@@ -8,3 +8,11 @@
 html {
   font-size: 18px;
 }
+
+body {
+  background-color: rgba(27, 36, 74, 1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}

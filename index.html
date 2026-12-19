@@ -6,9 +6,36 @@
 
     <!-- Global CSS-->
     <link rel="stylesheet" href="./css/global/reset.css" />
+    <link rel="stylesheet" href="./css/global/utils.css" />
+    <!-- CSS Modules-->
+    <link rel="stylesheet" href="./css/pages/home/scoreboard.css" />
   </head>
 
   <body>
-    <h1>Hello World</h1>
+    <main class="scoreboard">
+      <h1 class="sr-only">Basketball Scoreboard</h1>
+      <div class="columns">
+        <div class="score-col" id="home-col">
+          <h2 class="title">Home</h2>
+          <p class="score" data-score>0</p>
+          <ul class="btns">
+            <li><button class="btn" data-add-one>+1</button></li>
+            <li><button class="btn" data-add-two>+2</button></li>
+            <li><button class="btn" data-add-three>+3</button></li>
+          </ul>
+        </div>
+        <div class="score-col" id="guest-col">
+          <h2 class="title">Guest</h2>
+          <p class="score" data-score>0</p>
+          <ul class="btns">
+            <li><button class="btn" data-add-one>+1</button></li>
+            <li><button class="btn" data-add-two>+2</button></li>
+            <li><button class="btn" data-add-three>+3</button></li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <script src="./scripts/pages/home/index.js" type="module"></script>
   </body>
 </html>
